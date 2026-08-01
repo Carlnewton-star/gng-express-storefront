@@ -1,4 +1,4 @@
-const BACKEND_URL = "https://gng-express-backend.onrender.com/api";
+const BACKEND_URL = "https://gng-express-backend-qsqb.onrender.com/api";
 
 let currentUser = null;
 let orders = [];
